@@ -1,0 +1,6 @@
+{
+  "name": "GCP VPC Network Peering Showcase",
+  "description": "Interactive Google Cloud VPC Network Peering architecture guide, live routing & ping simulator, and verified lab walkthrough ready for GitHub and Vercel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,11 +1,22 @@
-<div align="center">
+# GCP VPC Network Peering — Interactive Lab & Architecture Showcase
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An interactive technical portfolio project documenting and simulating **Google Cloud VPC Network Peering** between `mynetwork` (`10.128.0.0/9`) and `privatenet` (`172.16.0.0/24`, `172.20.0.0/24`).
 
-  <h1>Built with AI Studio</h2>
+## What Is Included
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Interactive VPC Peering & Routing Sandbox**: Toggle `peering-1-2` and `peering-2-1` independently, watch GCP peering state transition (`Inactive` -> `Active`), inspect live dynamic route propagation (`peering-route-*`), and test private RFC 1918 vs External IP vs internal Compute Engine DNS pings.
+- **CIDR Overlap Validator**: Test subnet IP ranges across networks to verify non-overlapping RFC 1918 address space before peering.
+- **4-Stage Lab Walkthrough & Evidence Gallery**: Descriptive summaries, key architectural rules, `gcloud` CLI equivalents, and captured Google Cloud Console & SSH terminal screenshots from the completed lab.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Run Locally
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+## Deploy to Vercel
+
+1. Push this repository to GitHub.
+2. Import the repository in [Vercel](https://vercel.com/new).
+3. Vercel automatically detects Vite (`npm run build`, output directory `dist`) via `vercel.json`.
